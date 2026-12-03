@@ -12,7 +12,7 @@ Currently, I am an Engineering Lead on [Wise](https://wise.com)'s Partner Experi
 
 **[UK Rental Property Tax Calculator](https://tax-calculator.stefanis.dev/main.html)** – A side project born from necessity (and my inability to understand HMRC's documentation). It's a couples-focused financial planning tool that helps UK landlords navigate the byzantine world of rental property taxation without losing their minds.
 
-**Movie finder** – My answer to "what was the best movie from 1994?" Originally built in 2020 to settle endless arguments about film years. [Read about it on dev.to](https://dev.to/stefanisg/completing-a-side-project-presenting-avcud-1f1k). If you have thoughts, hit me up on [BlueSky](https://bsky.app/profile/stefanis.dev).
+**[Best Films Of](https://bestfilmsof.com)** – My answer to "what was the best movie from 1994?" It started in 2020 as a lockdown challenge to watch the best film of every year since I was born, which quickly turned into a much longer argument about what "best" actually means. It now ranks every year using IMDb ratings, critics, awards and box office, and tells you where you can stream the winners. [Read how it started on dev.to](https://dev.to/stefanisg/completing-a-side-project-presenting-avcud-1f1k). If you think I got your favourite year wrong, hit me up on [BlueSky](https://bsky.app/profile/stefanis.dev).
 
 Want updates on my projects? I occasionally remember to send updates via [my newsletter](https://stefanisg.substack.com).
 
